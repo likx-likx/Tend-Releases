@@ -6,9 +6,10 @@ Tend 的公开更新清单、发行说明和安装包。源码仓库保持私有
 
 见 [Releases](https://github.com/likx-likx/Tend-Releases/releases/latest)。
 
-- 首次安装：下载 `Tend-1.0.1.zip`，解压后把 `Tend.app` 拖到「应用程序」或 `~/Applications` 再打开。
+- 首次安装：下载 latest release 的 `Tend-<版本>.zip`，解压后把 `Tend.app` 拖到「应用程序」或 `~/Applications` 再打开。
 - 之后：Tend 通过 Sparkle 自动检查更新；也可以打开 设置 → 更新 手动点「检查更新」。
 - 自动更新 feed：`https://github.com/likx-likx/Tend-Releases/releases/latest/download/appcast.xml`
+- 当前最新：1.0.2（构建 103）。这是给 1.0.1 用户的在线更新，修复 DeepSeek 思考模式占满输出预算的问题。
 
 ## 注意
 
